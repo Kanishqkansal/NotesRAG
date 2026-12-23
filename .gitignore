@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+storage/
+uploads/
+*.pdf
+.env
+.env.*
+.vscode/
+.DS_Store
+Thumbs.db
+evaluation/*_results.json
+evaluation/generation_baseline.json
+evaluation/generation_strict_prompt.json

@@ -1,0 +1,42 @@
+[
+    {
+        "question": "Which action verb starts the Helping section example?",
+        "expected": "Provided",
+        "answerable": true
+    },
+    {
+        "question": "How many primary school students received academic support in the Helping example?",
+        "expected": "30+ students",
+        "answerable": true
+    },
+    {
+        "question": "What type of program provided academic support to the students?",
+        "expected": "A comprehensive after-school program",
+        "answerable": true
+    },
+    {
+        "question": "Give me three helping action verbs.",
+        "expected": "Any three valid verbs from the Helping section, such as Aided, Assisted and Supported if present in the document.",
+        "answerable": true
+    },
+    {
+        "question": "Is Calculated a quantitative action verb according to the document?",
+        "expected": "Yes",
+        "answerable": true
+    },
+    {
+        "question": "Give two quantitative action verbs from the document.",
+        "expected": "Any two valid verbs from the Quantitative section, such as Calculated and Estimated",
+        "answerable": true
+    },
+    {
+        "question": "What is the capital of Japan?",
+        "expected": "The document does not contain this information.",
+        "answerable": false
+    },
+    {
+        "question": "Explain the architecture of GPT-4.",
+        "expected": "The document does not contain this information.",
+        "answerable": false
+    }
+]

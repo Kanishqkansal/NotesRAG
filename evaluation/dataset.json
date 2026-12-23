@@ -1,0 +1,42 @@
+[
+    {
+        "question": "Give me five helping action verbs",
+        "section": "Helping"
+    },
+    {
+        "question": "Which verbs can I use to describe assisting students?",
+        "section": "Helping"
+    },
+    {
+        "question": "Suggest action verbs for providing academic support",
+        "section": "Helping"
+    },
+    {
+        "question": "Give me some leadership action verbs",
+        "section": "Leading"
+    },
+    {
+        "question": "What verbs can describe leading a team?",
+        "section": "Leading"
+    },
+    {
+        "question": "Give me action verbs related to problem solving",
+        "section": "Problem Solving"
+    },
+    {
+        "question": "What verbs describe resolving difficult problems?",
+        "section": "Problem Solving"
+    },
+    {
+        "question": "Give me some quantitative action verbs",
+        "section": "Quantitative"
+    },
+    {
+        "question": "Which verbs can describe calculating and estimating values?",
+        "section": "Quantitative"
+    },
+    {
+        "question": "Suggest resume verbs related to numerical analysis",
+        "section": "Quantitative"
+    }
+]

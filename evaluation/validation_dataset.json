@@ -1,0 +1,42 @@
+[
+    {
+        "question": "Which verbs can describe organizing weekly office schedules?",
+        "expected": "Any relevant action verbs from the Organizing section",
+        "answerable": true
+    },
+    {
+        "question": "By what percentage did employee satisfaction increase in the Planning example?",
+        "expected": "45%",
+        "answerable": true
+    },
+    {
+        "question": "How many new employees were trained in the Leading example?",
+        "expected": "20+ employees",
+        "answerable": true
+    },
+    {
+        "question": "How much was paper usage reduced in the Supervising example?",
+        "expected": "35%",
+        "answerable": true
+    },
+    {
+        "question": "Give me three action verbs related to debugging and problem solving.",
+        "expected": "Any three appropriate verbs from the Problem Solving section",
+        "answerable": true
+    },
+    {
+        "question": "What salary did the employee receive?",
+        "expected": "The document does not provide this information.",
+        "answerable": false
+    },
+    {
+        "question": "What was the name of the primary school?",
+        "expected": "The document does not provide this information.",
+        "answerable": false
+    },
+    {
+        "question": "What programming language is used to train neural networks?",
+        "expected": "The document does not provide this information.",
+        "answerable": false
+    }
+]
